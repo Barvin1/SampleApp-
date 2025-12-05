@@ -17,7 +17,7 @@ namespace SampleApp.API.Data
         }
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseNpgsql("Host=192.168.4.90;Port=5432;Database=02ip215;Username=02ip215;Password=02ip215");
+            optionsBuilder.UseNpgsql("Host=192.168.4.90;Port=5432;Database=03ip215;Username=03ip215;Password=03ip215");
         }
     }
 
